@@ -1,4 +1,4 @@
-# Leptos Cloudflare Implementation
+# demo-worker
 
 A full-stack web application built with [Leptos](https://leptos.dev/) and deployed on [Cloudflare Workers](https://workers.cloudflare.com/), showcasing server-side rendering (SSR) and client-side hydration capabilities.
 
@@ -16,7 +16,7 @@ This project demonstrates a modern approach to building isomorphic web applicati
 ## Project Structure
 
 ```
-leptos-cloudflare-workers/
+demo-worker/
 ├── src/
 │   ├── app.rs              # Main app component with routing setup
 │   ├── lib.rs              # Library root with SSR configuration

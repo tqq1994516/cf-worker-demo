@@ -4,15 +4,14 @@
   "description": "A full-stack web application built with [Leptos](https://leptos.dev/) and deployed on [Cloudflare Workers](https://workers.cloudflare.com/), showcasing server-side rendering (SSR) and client-side hydration capabilities.",
   "main": "index.js",
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.1.17",
-    "lightningcss": "^1.30.2",
-    "postcss": "^8.5.6",
-    "postcss-cli": "^11.0.0",
-    "tailwindcss": "^4.1.17"
+    "@tailwindcss/cli": "^4.1.14",
+    "daisyui": "^5.5.14",
+    "@iconify/tailwind4": "^1.2.0",
+    "tailwindcss": "^4.1.18"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "css:build": "postcss style/main.css -o public/main.css"
+    "build": "npx tailwindcss -i ./input.css -o ./style/output.css",
+    "watch": "npx tailwindcss -i ./input.css -o ./style/output.css --watch"
   },
   "repository": {
     "type": "git",
